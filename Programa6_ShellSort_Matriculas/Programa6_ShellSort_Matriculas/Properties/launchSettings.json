@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Programa6_ShellSort_Matriculas": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

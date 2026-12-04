@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Programa5_ShellSort_Tiempos": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

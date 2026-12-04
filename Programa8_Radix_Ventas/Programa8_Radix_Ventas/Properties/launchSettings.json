@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Programa8_Radix_Ventas": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

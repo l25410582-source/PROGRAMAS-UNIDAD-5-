@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Programa2_Burbuja_Inventario": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

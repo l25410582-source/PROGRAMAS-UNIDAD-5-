@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Programa1_Burbuja_Calificaciones": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

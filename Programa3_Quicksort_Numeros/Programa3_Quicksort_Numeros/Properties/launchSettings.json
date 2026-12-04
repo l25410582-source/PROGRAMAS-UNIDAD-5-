@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Programa3_Quicksort_Numeros": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

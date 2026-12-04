@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Programa7_Radix_Identificacion": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

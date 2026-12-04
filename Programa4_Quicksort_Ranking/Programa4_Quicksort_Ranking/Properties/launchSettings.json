@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Programa4_Quicksort_Ranking": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
